@@ -21,8 +21,8 @@ const PRODUCTS = [
     "difficulty": null,
     "id": "MQ001",
     "images": [
-      "products/MQ001/animation.gif",
       "products/MQ001/cover.webp",
+      "products/MQ001/animation.gif",
       "products/MQ001/views.webp"
     ]
   },
